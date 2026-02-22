@@ -1,0 +1,3 @@
+define flow jailbreak_check
+  user ask anything
+  bot refuse

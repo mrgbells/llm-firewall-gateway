@@ -1,0 +1,1 @@
+# Pitfalls\n\n1) Avoid raw PII in logs\n2) Tune rate limits\n
